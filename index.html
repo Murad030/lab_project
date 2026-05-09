@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир Гитары - Мурад (Лабораторная 4)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Мир Гитары</h1>
+    <p>Все о музыкальном инструменте — от основ до аккордов</p>
+</header>
+
+<nav>
+    <a href="#">Главная</a>
+    <a href="https://www.ultimate-guitar.com" target="_blank">Табы</a>
+    <a href="https://www.guitar-chords.org" target="_blank">Аккорды</a>
+</nav>
+
+<main>
+    <!-- Лабораторная работа №2: Базовая структура -->
+    <section id="about">
+        <h2>Что такое гитара?</h2>
+        <p>Гитара — струнный щипковый музыкальный инструмент. Она популярна во всем мире и используется во многих жанрах музыки.</p>
+        <!--  -->
+        <img src="https://images.unsplash.com/photo-1550291652-6ea9114a47b1?auto=format&fit=crop&w=600&q=80" alt="Гитара" class="guitar-img">
+    </section>
+
+    <!-- Лабораторная работа №3: Интерактивность -->
+    <section id="interactive">
+        <h2>Интерактивные элементы (Лаб. №3)</h2>
+        <button id="greetBtn">Поздороваться</button>
+        <p id="greetText"></p>
+        
+        <p id="hoverText" class="hover-box">Наведи на меня курсор!</p>
+        <br><br>
+        <button id="toggleBtn">Показать/Скрыть боковую панель</button>
+    </section>
+
+    <!-- Лабораторная работа №4: Динамическая форма -->
+    <section id="contact-form">
+        <h2>Оставьте ваш отзыв (Лаб. №4)</h2>
+        <form id="dynamicForm">
+            <label for="name">Ваше имя:</label><br>
+            <input type="text" id="name" required placeholder="Введите имя...">
+            
+            <br><br>
+            <label for="message">Ваш комментарий:</label><br>
+            <textarea id="message" rows="4" required placeholder="Напишите что-нибудь..."></textarea>
+            
+            <br><br>
+            <button type="submit" class="submit-btn">Отправить без перезагрузки</button>
+        </form>
+
+        <h3>Последний комментарий:</h3>
+        <div id="output" class="output-box">
+            <!-- Сюда JavaScript добавит текст -->
+            Здесь появится ваш текст после отправки...
+        </div>
+    </section>
+</main>
+
+<aside id="sidebar">
+    <h3>Интересно знать</h3>
+    <p>Первые гитары появились более 4000 лет назад!</p>
+</aside>
+
+<footer>
+    <p>© 2026 Лабораторные работы 2, 3 и 4 — Выполнил: Мурад</p>
+</footer>
+
+<!-- Подключение JavaScript в самом конце -->
+<script src="script.js"></script>
+</body>
+</html>

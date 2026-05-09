@@ -1,0 +1,66 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background-color: #f4ece1;
+    color: #3e2723;
+}
+
+header {
+    background-color: #5d4037;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+nav {
+    background-color: #3e2723;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #d7ccc8;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin: 20px auto;
+    width: 70%; /* Bölməni bir az daraltdıq */
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Şəklin ölçüsünü tənzimləyən hissə */
+.guitar-img {
+    display: block;
+    width: 300px; /* Şəklin eni artıq 300 pikseldir */
+    height: auto;
+    margin: 20px auto; /* Şəkli mərkəzləşdirir */
+    border-radius: 8px;
+    border: 3px solid #5d4037;
+}
+
+aside {
+    background-color: #d7ccc8;
+    padding: 15px;
+    margin: 20px auto;
+    width: 70%;
+    border-radius: 8px;
+    border-left: 6px solid #5d4037;
+}
+
+footer {
+    background-color: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
